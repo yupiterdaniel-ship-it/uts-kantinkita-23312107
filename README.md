@@ -32,3 +32,13 @@ Rincian lengkap ada di `docs/ruang-lingkup.md`.
 | `docs/kebutuhan-nonfungsional.md` | Kebutuhan nonfungsional terukur |
 | `docs/user-stories.md` | User story yang merujuk Issue |
 | `docs/acceptance-criteria.md` | Acceptance criteria Issue terpilih |
+
+## Cara Menggunakan Repositori
+1. Clone repositori:
+   ```bash
+   git clone https://github.com/<username>/<nama-repo>.git
+   cd <nama-repo>
+   ```
+2. Baca dokumentasi di folder `docs/`, mulai dari `visi-produk.md` lalu `ruang-lingkup.md`.
+3. Lihat daftar pekerjaan di tab **Issues**. Label `kk-fitur`, `kk-bug`, dan `kk-dokumentasi` menunjukkan jenis pekerjaan, label `kk-prioritas-*` menunjukkan urgensi, dan label `kk-status-*` menunjukkan progres.
+4. Setiap perubahan dicatat dengan commit yang pesannya jelas, misalnya `docs: tambahkan visi produk KantinKita`, lalu di-push ke GitHub.
